@@ -1,0 +1,7 @@
+@Lab5_RestAPI_HostAddress = http://localhost:5133
+
+
+Accept: application/json
+
+
+###
